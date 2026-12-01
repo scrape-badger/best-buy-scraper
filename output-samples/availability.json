@@ -1,0 +1,177 @@
+{
+  "sku": "6505727",
+  "zip_code": "55423",
+  "store_id": "7",
+  "fulfillment": {
+    "__typename": "FulfillmentOptionsList",
+    "buttonStates": [
+      {
+        "__typename": "ButtonState",
+        "buttonState": "ADD_TO_CART",
+        "condition": "NEW",
+        "displayText": "Add to Cart",
+        "fulfillmentOption": null,
+        "hyperlinkUrl": null,
+        "planButtonState": null,
+        "planDisplayText": null,
+        "secondaryButtonState": "BUY_NOW",
+        "secondaryDisplayText": "Buy now",
+        "skuId": "6505727"
+      }
+    ],
+    "deliveryDetails": [
+      {
+        "__typename": "FulfillmentDeliveryDetail",
+        "deliveryAvailability": [
+          {
+            "__typename": "FulfillmentDeliveryAvailability",
+            "condition": "NEW",
+            "backordered": null,
+            "deliverable": null,
+            "deliveryEligible": null,
+            "deliveryServices": null,
+            "deliverySlots": null,
+            "forceSkipScheduling": null,
+            "forceSkipSchedulingReasonCode": null,
+            "homeDeliveryDisplayDateType": null,
+            "inStoreOnly": null,
+            "installationEligible": null,
+            "installationSlots": null,
+            "productAppointmentType": null,
+            "installationAppointmentType": null,
+            "dropoffAppointmentType": null,
+            "salLocationId": null,
+            "restrictions": null
+          }
+        ],
+        "destinationZipCode": null,
+        "sku": "6505727"
+      }
+    ],
+    "ispuDetails": [
+      {
+        "__typename": "InStorePickupDetail",
+        "installationEligible": null,
+        "ispuAvailability": [
+          {
+            "__typename": "InStorePickupAvailability",
+            "whenAvailableFlag": null,
+            "restrictions": null,
+            "quantity": null,
+            "promiseByStreetDate": null,
+            "preorderable": null,
+            "pickupEligible": true,
+            "minPickupInHours": null,
+            "minDate": null,
+            "maxDate": null,
+            "instoreInventoryAvailable": false,
+            "inStoreServices": null,
+            "inStoreOnly": false,
+            "fulfillmentType": null,
+            "fulfillDate": null,
+            "emailEligible": null,
+            "downloadEligible": null,
+            "displayDateType": null,
+            "condition": "NEW",
+            "backordered": null
+          }
+        ],
+        "maximumDistanceChecked": null,
+        "nearbyLocation": null,
+        "numberOfStoresChecked": null,
+        "sku": "6505727",
+        "nearbyLocations": null,
+        "store": {
+          "__typename": "FulfillmentPickUpStore",
+          "city": "Roseville",
+          "name": "Roseville",
+          "storeId": "7",
+          "zip": "55113"
+        }
+      }
+    ],
+    "shippingDetails": [
+      {
+        "__typename": "FulfillmentShippingDetail",
+        "destinationZipCode": "55423",
+        "sku": "6505727",
+        "abTestMetadata": null,
+        "shippingAvailability": [
+          {
+            "__typename": "FulfillmentShippingAvailability",
+            "backordered": null,
+            "condition": "NEW",
+            "customerLOSGroup": [
+              {
+                "__typename": "FulfillmentCustomerLOSGroup",
+                "customerLosGroupId": 1,
+                "displayDateType": "IN_HAND",
+                "maxLineItemMaxDate": "2026-12-03",
+                "name": "One Day",
+                "minLineItemMaxDate": "2026-12-03",
+                "price": 21.97,
+                "max_line_item_max_date_at": "2026-12-03T00:00:00Z",
+                "max_line_item_max_date_utc": 1796256000.0,
+                "max_line_item_max_date_precision": "day",
+                "min_line_item_max_date_at": "2026-12-03T00:00:00Z",
+                "min_line_item_max_date_utc": 1796256000.0,
+                "min_line_item_max_date_precision": "day"
+              },
+              {
+                "__typename": "FulfillmentCustomerLOSGroup",
+                "customerLosGroupId": 2,
+                "displayDateType": "IN_HAND",
+                "maxLineItemMaxDate": "2026-12-04",
+                "name": "Two Day",
+                "minLineItemMaxDate": "2026-12-04",
+                "price": 0,
+                "max_line_item_max_date_at": "2026-12-04T00:00:00Z",
+                "max_line_item_max_date_utc": 1796342400.0,
+                "max_line_item_max_date_precision": "day",
+                "min_line_item_max_date_at": "2026-12-04T00:00:00Z",
+                "min_line_item_max_date_utc": 1796342400.0,
+                "min_line_item_max_date_precision": "day"
+              }
+            ],
+            "defaultCustomerLosGroupId": 2,
+            "directToBoxEligible": false,
+            "downloadEligible": false,
+            "emailEligible": false,
+            "fulfillByVendor": false,
+            "inStoreOnly": false,
+            "installationEligible": false,
+            "levelOfServices": [
+              {
+                "__typename": "FulfillmentShippingLevelOfService",
+                "code": "1 Day National",
+                "id": 5,
+                "isLessThanTruckload": false,
+                "isScheduleParcelDelivery": false,
+                "customerLosGroupId": 1,
+                "cutOffTime": "2026-12-02T10:30 CST",
+                "cut_off_time_at": "2026-12-02T16:30:00Z",
+                "cut_off_time_utc": 1796229000.0
+              },
+              {
+                "__typename": "FulfillmentShippingLevelOfService",
+                "code": "2 Day Regional",
+                "id": 4,
+                "isLessThanTruckload": false,
+                "isScheduleParcelDelivery": false,
+                "customerLosGroupId": 2,
+                "cutOffTime": "2026-12-02T12:00 CST",
+                "cut_off_time_at": "2026-12-02T18:00:00Z",
+                "cut_off_time_utc": 1796234400.0
+              }
+            ],
+            "preorderable": null,
+            "promiseByStreetDate": null,
+            "restrictions": null,
+            "shippingEligible": true,
+            "whenAvailableFlag": null
+          }
+        ]
+      }
+    ]
+  }
+}

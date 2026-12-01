@@ -1,0 +1,1277 @@
+{
+  "reviews": [
+    {
+      "id": "f9c1becb-96a6-32bd-af7a-3d41e6a8caee",
+      "title": "Wonderful product for music lovers",
+      "text": "I did not face any issues and working perfectly till today",
+      "rating": 5.0,
+      "author": "Rishi",
+      "submitted_at": "2026-12-01T18:01:06Z",
+      "submitted_utc": 1796148066.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "f9c1becb-96a6-32bd-af7a-3d41e6a8caee",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Wonderful product for music lovers",
+        "text": "I did not face any issues and working perfectly till today",
+        "author": "Rishi",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6505727/review/452613346?campaignid=RR_&return=",
+        "submissionTime": "2026-12-01T12:01:06.000-06:00",
+        "brandResponses": [],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 84,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "16b6ba2c-67e5-3653-964d-a47ed923d443",
+      "title": "Best headphone",
+      "text": "Been using for a month, no complaints ! Smooth and ANC works great.",
+      "rating": 5.0,
+      "author": "UrbanGuy",
+      "submitted_at": "2026-12-01T15:17:56Z",
+      "submitted_utc": 1796138276.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "16b6ba2c-67e5-3653-964d-a47ed923d443",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Best headphone",
+        "text": "Been using for a month, no complaints ! Smooth and ANC works great.",
+        "author": "UrbanGuy",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "productDetails": {
+          "name": "Sony - WH-1000XM5 Wireless Noise Cancelling Over-the-Ear Headphones - Blue",
+          "links": {
+            "pdpPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379",
+            "reviewsPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379#tabbed-customerreviews",
+            "rnrPath": "/site/reviews/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379"
+          },
+          "active": true
+        },
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6538379/review/452580549?campaignid=RR_&return=",
+        "submissionTime": "2026-12-01T09:17:56.000-06:00",
+        "brandResponses": [],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 31,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "9520773f-845e-3e23-bc6e-19803fccc61e",
+      "title": "Sound Cancellation Is Amazing",
+      "text": "By far the best set of headphones i’ve used. The noise cancellation is a game changer. Compared to my airpods, these cancel out noises way better. I love how comfortable they are as well, can wear them for hours and not have a headache or ear pain.",
+      "rating": 5.0,
+      "author": "JENNY",
+      "submitted_at": "2026-12-01T04:52:09Z",
+      "submitted_utc": 1796100729.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "9520773f-845e-3e23-bc6e-19803fccc61e",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Sound Cancellation Is Amazing",
+        "text": "By far the best set of headphones i’ve used. The noise cancellation is a game changer. Compared to my airpods, these cancel out noises way better. I love how comfortable they are as well, can wear them for hours and not have a headache or ear pain.",
+        "author": "JENNY",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6505727/review/452532495?campaignid=RR_&return=",
+        "submissionTime": "2026-11-30T22:52:09.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nHello JENNY,<br /><br />Thank you for choosing Sony!<br /><br />We&#39;re elated to hear that the WH1000XM5 headphones are the best you have ever used! It is wonderful that the noise cancellation has been a game changer compared to your previous earbuds, and that the lightweight comfort lets you listen for hours without headaches or ear pain. We truly appreciate you sharing your experience, and we hope they continue to make your daily listening effortless and relaxing.<br /><br />Best regards,<br />-Fred\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T18:15:45.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 89,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "ceee363f-dbf6-3ecc-a452-5d0ca398487c",
+      "title": "Okayish i guess",
+      "text": "I think these headphones are just okay, I was buying these thinkthing they would be the best things ever but maybe my expectations were too high. Them not being able to fold is a big drawback I think the finger controls are annoying aswell.",
+      "rating": 2.0,
+      "author": "LUISL",
+      "submitted_at": "2026-12-01T04:12:18Z",
+      "submitted_utc": 1796098338.0,
+      "recommended": false,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "ceee363f-dbf6-3ecc-a452-5d0ca398487c",
+        "topicType": "review",
+        "rating": 2,
+        "recommended": false,
+        "title": "Okayish i guess",
+        "text": "I think these headphones are just okay, I was buying these thinkthing they would be the best things ever but maybe my expectations were too high. Them not being able to fold is a big drawback I think the finger controls are annoying aswell.",
+        "author": "LUISL",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6505727/review/452528023?campaignid=RR_&return=",
+        "submissionTime": "2026-11-30T22:12:18.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nHello LUISL,<br />Thanks so much for sharing your honest review with us. We are really sorry to hear that the WH-1000XM5 headphones did not live up to what you were hoping for.<br /><br />Your thoughts are super valuable to us, and we really appreciate you taking the time to tell us what you like and what you wish was different. <br /><br />Thank you again for giving Sony headphones a try and for your honest feedback.<br />Kind regards,<br />Estefany\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T19:30:36.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 30,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "4fe3cc75-6b6a-378d-85e6-5f272ee34ba1",
+      "title": "Best Headphones Ever!",
+      "text": "I love these headphones. They cancel out sound perfectly. Last week I wore them on a flight and a drunk woman yelled the entire time. But. I didn't notice a thing",
+      "rating": 5.0,
+      "author": "RAUKF",
+      "submitted_at": "2026-12-01T03:55:04Z",
+      "submitted_utc": 1796097304.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "4fe3cc75-6b6a-378d-85e6-5f272ee34ba1",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Best Headphones Ever!",
+        "text": "I love these headphones. They cancel out sound perfectly. Last week I wore them on a flight and a drunk woman yelled the entire time. But. I didn't notice a thing",
+        "author": "RAUKF",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6505727/review/452524391?campaignid=RR_&return=",
+        "submissionTime": "2026-11-30T21:55:04.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nHello RAUKF,<br /><br />Thank you for choosing Sony!<br /><br />We&#39;re excited to hear that you love your WH1000XM5 headphones and that they canceled out sound perfectly on your recent flight! Turning a noisy cabin with a loud passenger into a peaceful trip is exactly what they are designed for. We truly appreciate you sharing your story, and we wish you many more quiet and relaxing travels ahead.<br /><br />Best regards,<br />-Fred\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T18:15:45.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 66,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "2e449959-fe50-3b40-88a2-9aa1c621f026",
+      "title": "Great noise cancelling Headphones",
+      "text": "Great noise cancelling Headphones from Sony. I bought these in-store, and loved that I was able to test out the different XM6 and XM5 versions of the headphones. Color and feel of the Sony XM5 was great for me. Sound quality -- for the type of listening I was planning to do also made the most sense.",
+      "rating": 5.0,
+      "author": "TONYW",
+      "submitted_at": "2026-11-30T18:47:29Z",
+      "submitted_utc": 1796064449.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "2e449959-fe50-3b40-88a2-9aa1c621f026",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Great noise cancelling Headphones",
+        "text": "Great noise cancelling Headphones from Sony. I bought these in-store, and loved that I was able to test out the different XM6 and XM5 versions of the headphones. Color and feel of the Sony XM5 was great for me. Sound quality -- for the type of listening I was planning to do also made the most sense.",
+        "author": "TONYW",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "productDetails": {
+          "name": "Sony - WH-1000XM5 Wireless Noise Cancelling Over-the-Ear Headphones - Blue",
+          "links": {
+            "pdpPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379",
+            "reviewsPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379#tabbed-customerreviews",
+            "rnrPath": "/site/reviews/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379"
+          },
+          "active": true
+        },
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6538379/review/452421256?campaignid=RR_&return=",
+        "submissionTime": "2026-11-30T12:47:29.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nThanks for sharing your thoughts, TONYW!<br /><br />We are so glad you got a chance to compare the options in-store and found that the color, feel, and sound quality on the WH-1000XM5 were the right fit for what you were looking for.<br /><br />Thank you for choosing Sony!<br /><br />Best regards, Gus, Sony Social Media Team\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T00:15:37.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 3,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "087fa142-ca48-3ac5-a76d-2c533039f4fe",
+      "title": "Sony - WH-1000XM5",
+      "text": "Good headphones better for it’s noice cancellation",
+      "rating": 5.0,
+      "author": "ROHITHK",
+      "submitted_at": "2026-11-30T18:40:24Z",
+      "submitted_utc": 1796064024.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "087fa142-ca48-3ac5-a76d-2c533039f4fe",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Sony - WH-1000XM5",
+        "text": "Good headphones better for it’s noice cancellation",
+        "author": "ROHITHK",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "productDetails": {
+          "name": "Sony - WH-1000XM5 Wireless Noise Cancelling Over-the-Ear Headphones - Blue",
+          "links": {
+            "pdpPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379",
+            "reviewsPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379#tabbed-customerreviews",
+            "rnrPath": "/site/reviews/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379"
+          },
+          "active": true
+        },
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6538379/review/452419969?campaignid=RR_&return=",
+        "submissionTime": "2026-11-30T12:40:24.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nWe really appreciate the review, ROHITHK!<br /><br />We are so glad to hear you are enjoying your WH-1000XM5 and that the noise cancellation is standing out for you.<br /><br />Thank you for choosing Sony!<br /><br />Best regards, Gus, Sony Social Media Team\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T00:15:36.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 3,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "cc0eb1fe-c499-3e86-908f-9cca6af6c7f6",
+      "title": "Worth every penny, especially for commuting!",
+      "text": "I commute between San Diego and Orange County quite frequently, so having a good pair of noise-cancelling headphones is a must for me. The Sony XM5s are fantastic! The noise cancellation is impressive, the sound is crisp with plenty of bass, and they’re comfortable enough to wear for extended periods of time. I listen to everything from rock and hip-hop to reggae, and these headphones handle all of them extremely well.\n\nThe battery life is another big plus, and the midnight blue color looks even better in person. They’re a little pricey, but sometimes you get what you pay for. I would definitely recommend these to anyone who travels frequently or simply enjoys listening to their music without all the background noise.",
+      "rating": 5.0,
+      "author": "IVAN",
+      "submitted_at": "2026-11-30T17:37:00Z",
+      "submitted_utc": 1796060220.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "cc0eb1fe-c499-3e86-908f-9cca6af6c7f6",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Worth every penny, especially for commuting!",
+        "text": "I commute between San Diego and Orange County quite frequently, so having a good pair of noise-cancelling headphones is a must for me. The Sony XM5s are fantastic! The noise cancellation is impressive, the sound is crisp with plenty of bass, and they’re comfortable enough to wear for extended periods of time. I listen to everything from rock and hip-hop to reggae, and these headphones handle all of them extremely well.\n\nThe battery life is another big plus, and the midnight blue color looks even better in person. They’re a little pricey, but sometimes you get what you pay for. I would definitely recommend these to anyone who travels frequently or simply enjoys listening to their music without all the background noise.",
+        "author": "IVAN",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "productDetails": {
+          "name": "Sony - WH-1000XM5 Wireless Noise Cancelling Over-the-Ear Headphones - Blue",
+          "links": {
+            "pdpPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379",
+            "reviewsPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379#tabbed-customerreviews",
+            "rnrPath": "/site/reviews/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379"
+          },
+          "active": true
+        },
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6538379/review/452406790?campaignid=RR_&return=",
+        "submissionTime": "2026-11-30T11:37:00.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nWe really appreciate the review, IVAN!<br /><br />We are so glad to hear your WH-1000XM5 are making your commute much more enjoyable, and that the noise cancellation, comfort, battery life, and sound across all your favorite genres are hitting the mark.<br /><br />Thank you for choosing Sony!<br /><br />Best regards, Gus, Sony Social Media Team\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T00:15:37.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 684,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "19aa2b3a-8b47-3029-b148-73c3eeea9804",
+      "title": "Great noise cancellation with a few caveats",
+      "text": "The Sony WH-1000XM5 headphones are lightweight, super comfortable for long listening sessions, and deliver impressive noise cancellation and call quality. Battery life easily holds up for days of use, and tweaking the EQ in the app makes the sound much cleaner than the bass-heavy default tuning. The main downsides are the bulky carrying case (since they don't fold) and well-documented hinge durability concerns—so handle them gently and aim to grab them on sale rather than at full price.",
+      "rating": 5.0,
+      "author": "YASHB",
+      "submitted_at": "2026-11-30T16:59:06Z",
+      "submitted_utc": 1796057946.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [
+        {
+          "photoId": "276a81f3-fbca-3ef2-8f6f-c31cc380a9fe",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/06af5ac9-b8a5-5bee-b203-c803e04178c6",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/29d35c7b805b353891e7806b499131ec.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/118cda49-6edc-51ea-abae-e0ba7e9ec2d1",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        },
+        {
+          "photoId": "480275e3-b0c2-346a-9df0-f4d2e6cfd3ba",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/70924236-60ee-5caf-88d6-f2a785e685cb",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/fb5b586d659c527dffd1f0a9aaf81b45.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/2b8031c3-e76a-5c4c-9cc2-c93ad0d68e14",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        },
+        {
+          "photoId": "10ca2c05-33c8-3449-b1c9-8461b56e2586",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/19c0f270-9e55-56fb-b6ba-696962118ed5",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/c0f03e665ff4f6c2d680624fe8f6a0f2.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/8acb868a-c7de-5c48-8f56-cb08ff2b9d72",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        },
+        {
+          "photoId": "813926cf-bdec-3868-ba7a-9f4580cb51d1",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/ef7db2e9-6e8b-5959-88b6-7a66faf9d4e6",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/6285b5dde7ca2738c3d79405d3f4c8a7.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/d1e4d582-5c15-5627-896b-eb001eab810a",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        },
+        {
+          "photoId": "42efa212-6746-3ba7-851d-da061a6a4cf4",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/04d107c4-dbf5-5ed9-aed2-99b5b11e8bae",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/0509ce39939d7abd304c358577d9608f.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/3709417d-004c-56d7-b339-92b94aff5a54",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        },
+        {
+          "photoId": "1f809465-4136-3d4f-86f5-0f1272452010",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/c2fcba04-e975-54ea-8163-b81d1d260b2c",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/a5765dbec5c2494cc7a29ecbe3555ae2.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/e26a9177-68c3-5030-8674-71c2147883c5",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        }
+      ],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "19aa2b3a-8b47-3029-b148-73c3eeea9804",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Great noise cancellation with a few caveats",
+        "text": "The Sony WH-1000XM5 headphones are lightweight, super comfortable for long listening sessions, and deliver impressive noise cancellation and call quality. Battery life easily holds up for days of use, and tweaking the EQ in the app makes the sound much cleaner than the bass-heavy default tuning. The main downsides are the bulky carrying case (since they don't fold) and well-documented hinge durability concerns—so handle them gently and aim to grab them on sale rather than at full price.",
+        "author": "YASHB",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6505727/review/452399396?campaignid=RR_&return=",
+        "submissionTime": "2026-11-30T10:59:06.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nHi YASHB, <br /><br />It is great to hear how much you are enjoying the lightweight comfort, noise cancellation, and multi-day battery life of your WH-1000XM5 headphones. Diving into the Sony Headphones Connect app to customize the EQ is one of the best ways to dial in your ideal sound profile, and we are glad to hear it brought out the clarity you were looking for alongside the clear call quality.<br /><br />We also appreciate you sharing honest feedback about the carrying case size and overall handling. Feedback like yours helps our teams continue refining future designs.<br /><br />Thank you for choosing Sony to be part of your daily listening!<br /><br />Regards, <br />Dominick\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T19:30:36.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [
+          {
+            "photoId": "276a81f3-fbca-3ef2-8f6f-c31cc380a9fe",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/06af5ac9-b8a5-5bee-b203-c803e04178c6",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/29d35c7b805b353891e7806b499131ec.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/118cda49-6edc-51ea-abae-e0ba7e9ec2d1",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          },
+          {
+            "photoId": "480275e3-b0c2-346a-9df0-f4d2e6cfd3ba",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/70924236-60ee-5caf-88d6-f2a785e685cb",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/fb5b586d659c527dffd1f0a9aaf81b45.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/2b8031c3-e76a-5c4c-9cc2-c93ad0d68e14",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          },
+          {
+            "photoId": "10ca2c05-33c8-3449-b1c9-8461b56e2586",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/19c0f270-9e55-56fb-b6ba-696962118ed5",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/c0f03e665ff4f6c2d680624fe8f6a0f2.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/8acb868a-c7de-5c48-8f56-cb08ff2b9d72",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          },
+          {
+            "photoId": "813926cf-bdec-3868-ba7a-9f4580cb51d1",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/ef7db2e9-6e8b-5959-88b6-7a66faf9d4e6",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/6285b5dde7ca2738c3d79405d3f4c8a7.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/d1e4d582-5c15-5627-896b-eb001eab810a",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          },
+          {
+            "photoId": "42efa212-6746-3ba7-851d-da061a6a4cf4",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/04d107c4-dbf5-5ed9-aed2-99b5b11e8bae",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/0509ce39939d7abd304c358577d9608f.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/3709417d-004c-56d7-b339-92b94aff5a54",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          },
+          {
+            "photoId": "1f809465-4136-3d4f-86f5-0f1272452010",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/c2fcba04-e975-54ea-8163-b81d1d260b2c",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/a5765dbec5c2494cc7a29ecbe3555ae2.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/e26a9177-68c3-5030-8674-71c2147883c5",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          }
+        ],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 1,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    },
+    {
+      "id": "cc2a31a2-fa8c-3c78-a1ed-3e72870f77d7",
+      "title": "Best sounding headphones",
+      "text": "I have owned a few pair of headphones and earbuds in the past. My most current setup is the AirPods Pro 2 and now these Sonys XM5. The sound is so much better and the headset make it more comfortable for me to seat for hours and don’t hurt my head.",
+      "rating": 5.0,
+      "author": "killingfoxy50",
+      "submitted_at": "2026-11-30T04:59:26Z",
+      "submitted_utc": 1796014766.0,
+      "recommended": true,
+      "verified_purchase": true,
+      "helpful_count": 0,
+      "unhelpful_count": 0,
+      "photos": [],
+      "badges": [
+        {
+          "badgeCode": "Incentivized",
+          "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+          "badgeName": "Incentivized",
+          "badgeType": "Custom",
+          "fileName": null,
+          "iconText": null,
+          "iconPath": null,
+          "index": 90900
+        },
+        {
+          "badgeCode": "VerifiedPurchaser",
+          "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+          "badgeName": "Verified Purchaser",
+          "badgeType": "Custom",
+          "fileName": "badgeContextual-verifiedPurchaser.jpg",
+          "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+          "iconText": "Verified Purchase",
+          "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+          "index": 100000,
+          "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+        }
+      ],
+      "raw": {
+        "id": "cc2a31a2-fa8c-3c78-a1ed-3e72870f77d7",
+        "topicType": "review",
+        "rating": 5,
+        "recommended": true,
+        "title": "Best sounding headphones",
+        "text": "I have owned a few pair of headphones and earbuds in the past. My most current setup is the AirPods Pro 2 and now these Sonys XM5. The sound is so much better and the headset make it more comfortable for me to seat for hours and don’t hurt my head.",
+        "author": "killingfoxy50",
+        "positiveFeedbackCount": 0,
+        "negativeFeedbackCount": 0,
+        "productDetails": {
+          "name": "Sony - WH-1000XM5 Wireless Noise Cancelling Over-the-Ear Headphones - Blue",
+          "links": {
+            "pdpPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379",
+            "reviewsPath": "/site/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379.p?skuId=6538379#tabbed-customerreviews",
+            "rnrPath": "/site/reviews/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-blue/6538379"
+          },
+          "active": true
+        },
+        "commentCount": 0,
+        "writeCommentUrl": "/site/reviews/submission/6538379/review/452333561?campaignid=RR_&return=",
+        "submissionTime": "2026-11-29T22:59:26.000-06:00",
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nThank you for the feedback, killingfoxy50!<br /><br />We are so glad to hear the sound quality on the WH-1000XM5 is a noticeable step up for you, and that they stay comfortable enough to wear for hours without hurting your head. Getting that mix of great audio and all day comfort makes a huge difference.<br /><br />Thank you for choosing Sony!<br /><br />Best regards, Gus, Sony Social Media Team\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/Sony_US.jpg\" alt=\"Sony_US\" title=\"Sony_US\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-11-30T19:45:51.000Z"
+          }
+        ],
+        "badges": [
+          {
+            "badgeCode": "Incentivized",
+            "badgeDescription": "This reviewer received promo considerations or sweepstakes entry for writing a review.",
+            "badgeName": "Incentivized",
+            "badgeType": "Custom",
+            "fileName": null,
+            "iconText": null,
+            "iconPath": null,
+            "index": 90900
+          },
+          {
+            "badgeCode": "VerifiedPurchaser",
+            "badgeDescription": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+            "badgeName": "Verified Purchaser",
+            "badgeType": "Custom",
+            "fileName": "badgeContextual-verifiedPurchaser.jpg",
+            "imageURL": "https://bestbuy.ugc.bazaarvoice.com/static/3545w/badgeContextual-verifiedPurchaser.jpg",
+            "iconText": "Verified Purchase",
+            "iconPath": "/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg",
+            "index": 100000,
+            "iconUrl": "https://www.bestbuy.com/~assets/bby/_com/ugc-raas/ugc-common-assets/ugc-badge-verified-check.svg"
+          }
+        ],
+        "photos": [],
+        "qualityRating": null,
+        "valueRating": null,
+        "easeOfUseRating": null,
+        "daysOfOwnership": 1,
+        "pros": null,
+        "cons": null,
+        "secondaryRatings": []
+      }
+    }
+  ],
+  "total_results": 4973,
+  "page": 1,
+  "total_pages": 498,
+  "statistics": {
+    "sku": "6505727",
+    "verifiedPurchaseCount": 4747,
+    "distribution": [
+      {
+        "value": 5,
+        "count": 3912,
+        "actualPercent": "78.66478986527247",
+        "roundedPercent": 79
+      },
+      {
+        "value": 4,
+        "count": 613,
+        "actualPercent": "12.326563442589986",
+        "roundedPercent": 12
+      },
+      {
+        "value": 3,
+        "count": 188,
+        "actualPercent": "3.7804142368791473",
+        "roundedPercent": 4
+      },
+      {
+        "value": 1,
+        "count": 162,
+        "actualPercent": "3.257590991353308",
+        "roundedPercent": 3
+      },
+      {
+        "value": 2,
+        "count": 98,
+        "actualPercent": "1.9706414639050875",
+        "roundedPercent": 2
+      }
+    ],
+    "prosDistribution": [
+      {
+        "value": "Sound Quality",
+        "count": 3613,
+        "actualPercent": "61.71848308848651",
+        "roundedPercent": 62
+      },
+      {
+        "value": "Comfort",
+        "count": 1139,
+        "actualPercent": "19.456781687734882",
+        "roundedPercent": 19
+      },
+      {
+        "value": "Battery Life",
+        "count": 711,
+        "actualPercent": "12.145541510078578",
+        "roundedPercent": 12
+      },
+      {
+        "value": "Weight",
+        "count": 269,
+        "actualPercent": "4.5951486163307145",
+        "roundedPercent": 5
+      },
+      {
+        "value": "Bass",
+        "count": 122,
+        "actualPercent": "2.0840450973693203",
+        "roundedPercent": 2
+      }
+    ],
+    "consDistribution": [
+      {
+        "value": "Portability",
+        "count": 85,
+        "actualPercent": "36.016949152542374",
+        "roundedPercent": 36
+      },
+      {
+        "value": "Price",
+        "count": 63,
+        "actualPercent": "26.694915254237287",
+        "roundedPercent": 27
+      },
+      {
+        "value": "Connectivity",
+        "count": 53,
+        "actualPercent": "22.45762711864407",
+        "roundedPercent": 22
+      },
+      {
+        "value": "Volume",
+        "count": 30,
+        "actualPercent": "12.711864406779661",
+        "roundedPercent": 13
+      },
+      {
+        "value": "Touch Controls",
+        "count": 5,
+        "actualPercent": "2.1186440677966103",
+        "roundedPercent": 2
+      }
+    ],
+    "overallStats": {
+      "averageOverallRating": 4.6,
+      "overallDistributions": [
+        {
+          "value": 5,
+          "count": 3912,
+          "actualPercent": "78.66478986527247",
+          "roundedPercent": 79
+        },
+        {
+          "value": 4,
+          "count": 613,
+          "actualPercent": "12.326563442589986",
+          "roundedPercent": 12
+        },
+        {
+          "value": 3,
+          "count": 188,
+          "actualPercent": "3.7804142368791473",
+          "roundedPercent": 4
+        },
+        {
+          "value": 1,
+          "count": 162,
+          "actualPercent": "3.257590991353308",
+          "roundedPercent": 3
+        },
+        {
+          "value": 2,
+          "count": 98,
+          "actualPercent": "1.9706414639050875",
+          "roundedPercent": 2
+        }
+      ],
+      "overallProsDistributions": [
+        {
+          "value": "Sound Quality",
+          "count": 3613,
+          "actualPercent": "61.71848308848651",
+          "roundedPercent": 62
+        },
+        {
+          "value": "Comfort",
+          "count": 1139,
+          "actualPercent": "19.456781687734882",
+          "roundedPercent": 19
+        },
+        {
+          "value": "Battery Life",
+          "count": 711,
+          "actualPercent": "12.145541510078578",
+          "roundedPercent": 12
+        },
+        {
+          "value": "Weight",
+          "count": 269,
+          "actualPercent": "4.5951486163307145",
+          "roundedPercent": 5
+        },
+        {
+          "value": "Bass",
+          "count": 122,
+          "actualPercent": "2.0840450973693203",
+          "roundedPercent": 2
+        }
+      ],
+      "overallConsDistributions": [
+        {
+          "value": "Portability",
+          "count": 85,
+          "actualPercent": "36.016949152542374",
+          "roundedPercent": 36
+        },
+        {
+          "value": "Price",
+          "count": 63,
+          "actualPercent": "26.694915254237287",
+          "roundedPercent": 27
+        },
+        {
+          "value": "Connectivity",
+          "count": 53,
+          "actualPercent": "22.45762711864407",
+          "roundedPercent": 22
+        },
+        {
+          "value": "Volume",
+          "count": 30,
+          "actualPercent": "12.711864406779661",
+          "roundedPercent": 13
+        },
+        {
+          "value": "Touch Controls",
+          "count": 5,
+          "actualPercent": "2.1186440677966103",
+          "roundedPercent": 2
+        }
+      ],
+      "totalReviewCount": 4973,
+      "recommendedPercent": 91,
+      "topRated": true
+    }
+  },
+  "sort_options": [
+    {
+      "displayName": "Most relevant",
+      "value": "BEST_REVIEW"
+    },
+    {
+      "displayName": "Most helpful",
+      "value": "MOST_HELPFUL"
+    },
+    {
+      "displayName": "Most recent",
+      "value": "MOST_RECENT",
+      "selected": true
+    },
+    {
+      "displayName": "Oldest",
+      "value": "OLDEST"
+    },
+    {
+      "displayName": "Highest rating",
+      "value": "HIGHEST_RATING"
+    },
+    {
+      "displayName": "Lowest rating",
+      "value": "LOWEST_RATING"
+    }
+  ]
+}

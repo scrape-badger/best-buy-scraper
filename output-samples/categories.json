@@ -1,0 +1,153 @@
+{
+  "query": "headphones",
+  "categories": [
+    {
+      "parentFacetField": null,
+      "displayName": "Category",
+      "facetDisplay": "Yes",
+      "facetField": "category_facet",
+      "maxValue": 6,
+      "values": [
+        {
+          "count": null,
+          "value": "Over-Ear & On-Ear Headphones",
+          "categoryPath": "pcmcat143000050011",
+          "nestedValues": [
+            {
+              "categoryPath": "pcmcat331200050001",
+              "value": "Over-Ear Headphones",
+              "__typename": "SearchNestedValue"
+            },
+            {
+              "categoryPath": "pcmcat331200050000",
+              "value": "On-Ear Headphones",
+              "__typename": "SearchNestedValue"
+            }
+          ],
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Headphone Accessories",
+          "categoryPath": "pcmcat313100050031",
+          "nestedValues": [
+            {
+              "categoryPath": "pcmcat313100050035",
+              "value": "Headphone Cases",
+              "__typename": "SearchNestedValue"
+            },
+            {
+              "categoryPath": "pcmcat313100050034",
+              "value": "Headphone Amps",
+              "__typename": "SearchNestedValue"
+            },
+            {
+              "categoryPath": "pcmcat313100050036",
+              "value": "Headphone Adapters & Cables",
+              "__typename": "SearchNestedValue"
+            },
+            {
+              "categoryPath": "pcmcat223100050018",
+              "value": "Earbud Tips",
+              "__typename": "SearchNestedValue"
+            }
+          ],
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Earbud & In-Ear Headphones",
+          "categoryPath": "pcmcat143000050007",
+          "nestedValues": [
+            {
+              "categoryPath": "pcmcat1790966587357",
+              "value": "Translation Earbuds",
+              "__typename": "SearchNestedValue"
+            },
+            {
+              "categoryPath": "pcmcat1790966477797",
+              "value": "Sleep Earbuds",
+              "__typename": "SearchNestedValue"
+            }
+          ],
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Open-Ear Headphones",
+          "categoryPath": "pcmcat1705068483683",
+          "nestedValues": null,
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Computer Accessories & Peripherals",
+          "categoryPath": "abcat0515000",
+          "nestedValues": [
+            {
+              "categoryPath": "pcmcat304600050012",
+              "value": "Headsets & Microphones",
+              "__typename": "SearchNestedValue"
+            }
+          ],
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "All Headphones",
+          "categoryPath": "pcmcat144700050004",
+          "nestedValues": null,
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "True Wireless Earbud Headphones",
+          "categoryPath": "pcmcat1498066426386",
+          "nestedValues": null,
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Kids' Headphones",
+          "categoryPath": "pcmcat168000050041",
+          "nestedValues": null,
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Video Game Accessories",
+          "categoryPath": "abcat0715000",
+          "nestedValues": [
+            {
+              "categoryPath": "pcmcat1572279759550",
+              "value": "Gaming Headsets",
+              "__typename": "SearchNestedValue"
+            }
+          ],
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Recording Equipment",
+          "categoryPath": "pcmcat152100050020",
+          "nestedValues": [
+            {
+              "categoryPath": "pcmcat152100050022",
+              "value": "Audio Interfaces",
+              "__typename": "SearchNestedValue"
+            }
+          ],
+          "__typename": "SearchFacetValue"
+        },
+        {
+          "count": null,
+          "value": "Wired Headphones",
+          "categoryPath": "pcmcat1550847451874",
+          "nestedValues": null,
+          "__typename": "SearchFacetValue"
+        }
+      ],
+      "__typename": "SearchFacet"
+    }
+  ]
+}

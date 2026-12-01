@@ -1,0 +1,930 @@
+{
+  "skuId": "6505727",
+  "questionInfo": {
+    "aiQuestionCount": 0,
+    "aiAnswerCount": 0,
+    "answeredQuestionCount": 100,
+    "askAQuestionPage": "/site/questions/submission/6505727?campaignId=QA_&return=",
+    "isQnaEnabled": true,
+    "qnaStandalonePage": "/site/questions/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-black/6505727",
+    "totalAnswerCount": 270,
+    "totalQuestionCount": 111,
+    "aiSummary": "These over the ear headphones offer wireless Bluetooth connectivity and a wired connection option using the included cable. The design provides comfort for long flights and includes a travel case for storage. The white version features a textured finish that helps hide finger oils and smudges. Users can connect the headphones to phones and music players using the provided cord for environments where wireless connectivity is restricted. The included charging cable is short."
+  },
+  "questions": {
+    "results": [
+      {
+        "answerCount": 4,
+        "bazaarvoiceId": "9729214",
+        "id": "fa167f48-18ed-3492-88da-5138325af436",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-05-15T18:18:05.000-05:00",
+        "text": null,
+        "title": "Sony - WH-1000XM4 Wireless what improvement newer model?",
+        "userNickname": "Chad",
+        "answers": [
+          {
+            "brandImageUrl": null,
+            "id": "d0ef15ae-c29c-3277-a5d9-1ccdf88a1062",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 13,
+            "submissionTime": "2022-05-16T15:24:41.000-05:00",
+            "text": "The model has several differences. There are more microphones, different design, especially around the hinges, improved ANC and upgraded bluetooth codec support (from 5.0 to 5.2) and other internal design changes.",
+            "userNickname": null,
+            "badges": [],
+            "images": [],
+            "submitted_at": "2022-05-16T20:24:41Z",
+            "submitted_utc": 1652732681.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "6d24c8bd-90bb-3f6a-989a-e45535fb9ca4",
+            "negativeFeedbackCount": 1,
+            "positiveFeedbackCount": 9,
+            "submissionTime": "2022-05-18T20:14:42.000-05:00",
+            "text": "Better noise cancelling, battery life, and sound quality. They are keeping the XM4's around, so its up to you if you want to spend the extra $50 for the XM5",
+            "userNickname": null,
+            "badges": [],
+            "images": [],
+            "submitted_at": "2022-05-19T01:14:42Z",
+            "submitted_utc": 1652922882.0
+          },
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "0bb23b29-de00-3060-8fa4-3d276100b797",
+            "negativeFeedbackCount": 7,
+            "positiveFeedbackCount": 14,
+            "submissionTime": "2022-05-17T11:35:00.000-05:00",
+            "text": "Hi Chad, Great question!  The WH-1000XM5 headphones are our biggest step forward in noise canceling technology. From airplane noise to people’s voices, our WH-1000XM5 features 2 processors control 8 microphones for unprecedented noise cancellation and exceptional call quality. With a newly developed 30mm precision-engineereddriver, DSEE – Extreme and Hi-Res audio support the WH-1000XM5 headphones provide awe-inspiring audio quality. And with the totally revamped design and beautifully finished in newly developed soft fit leather that fits snugly around the head with less pressure on the ears while keeping out external sounds. Our elegant design with stepless slider, seamless swivel and hanger, and silent joints, makes WH-1000XM5 a pleasure to wear.\n\n \n\nRegards,\n\nSam",
+            "userNickname": "SonyListens",
+            "badges": [
+              {
+                "code": "bestAnswer",
+                "description": "This answer has been voted the best by other users.",
+                "name": "Best Answer"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-05-17T16:35:00Z",
+            "submitted_utc": 1652805300.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "a8580cc5-07b5-39dc-985a-f55efd0f1909",
+            "negativeFeedbackCount": 2,
+            "positiveFeedbackCount": 7,
+            "submissionTime": "2022-05-20T16:38:15.000-05:00",
+            "text": "Better ANC\nDouble processor\nBigger Ear pads with better leatherette cushions\nLighter in weight",
+            "userNickname": "Zack",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-05-20T21:38:15Z",
+            "submitted_utc": 1653082695.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-05-15T23:18:05Z",
+        "submitted_utc": 1652656685.0
+      },
+      {
+        "answerCount": 6,
+        "bazaarvoiceId": "9730040",
+        "id": "bdada9e1-c577-328c-83fd-35191451c18a",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-05-16T13:31:23.000-05:00",
+        "text": null,
+        "title": "My hearing is not what it used to be. Can the head phones be connected to TV audio: including receiver/home theater? So to allow for elimination of closed captioning? If not, do you know of a manufacturer and model that has this feature? Thanks.",
+        "userNickname": "Steve",
+        "answers": [
+          {
+            "brandImageUrl": null,
+            "id": "65e55103-2e64-3427-995a-ac0c0065cc19",
+            "negativeFeedbackCount": 1,
+            "positiveFeedbackCount": 13,
+            "submissionTime": "2022-05-16T19:40:17.000-05:00",
+            "text": "This actually depends on your tv/receiver. These headphones use a technology called Bluetooth. If your other audio equipment also supports Bluetooth, you can connect wirelessly. You can also connect with a cable if your audio equipment has a headphone jack. The included cable is probably not long enough, but you should be able to purchase a longer, third party cable.",
+            "userNickname": "Sneake",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              },
+              {
+                "code": "bestAnswer",
+                "description": "This answer has been voted the best by other users.",
+                "name": "Best Answer"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-05-17T00:40:17Z",
+            "submitted_utc": 1652748017.0
+          },
+          {
+            "brandImageUrl": "https://photos-us.bazaarvoice.com/photo/2/YnJhbmRhbnN3ZXJzOmJhZGdlb3ZlcnJpZGVpbWFnZQ/437f780c-4612-5f32-9afa-f0afeba6444b",
+            "id": "794e3951-1e44-3585-a2a4-d012c464a55d",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 5,
+            "submissionTime": "2022-05-18T15:26:01.000-05:00",
+            "text": "Thank you for your question, GrandpaSteve.  Yes, you can connect the WH1000XM5 to your TV using the 3.5mm headphone jack or via Bluetooth if your TV supports A2DP Bluetooth profile.\n\nOur ultra comfortable WH-1000XM5 headphones rewrite the rules for distraction-free listening and exceptional call clarity. Two processors control multiple microphones for unprecedented noise cancelling while Auto NC Optimizer automatically optimizes noise cancelling based on your wearing conditions and environment. The specially designed 30 mm driver unit delivers superior sound quality for all your entertainment.\n\nI hope this helps.\nErin",
+            "userNickname": "SonyListens",
+            "badges": [],
+            "images": [],
+            "submitted_at": "2022-05-18T20:26:01Z",
+            "submitted_utc": 1652905561.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "50684cdf-4719-3430-8a38-28a0f16a1ea9",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 2,
+            "submissionTime": "2022-05-16T16:53:18.000-05:00",
+            "text": "Idk about these. WH-1000XM4 hook great to sony bravia tv.also work if have device helps with hearing. Only fault found can't listen while charging.gl",
+            "userNickname": "Chad",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-05-16T21:53:18Z",
+            "submitted_utc": 1652737998.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "e68760ba-8907-3dfa-ba31-6c0b98f4e890",
+            "negativeFeedbackCount": 1,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2022-05-16T15:43:31.000-05:00",
+            "text": "I am not personally familiar with all of the technological tools to assist hard of hearing individuals with watching/listening to a tv. However, this is a bluetooth 5.2 (the latest codec I think) headphone that you could either connect directly to your tv if it has a bluetooth receiver internally. Otherwise, you can get a USB bluetooth transmitter dongle to plug into a USB port in your TV that would allow the headphone to connect wirelessly. Alternatively, you could buy a bluetooth transmitter that plugs into the 3.5mm analog jack on your TV. Newer TVs typically have bluetooth built in and you then simply need to pair your headphones with your TV as an audio source. If you are trying to connect to your receiver as part of a home theater setup, the process will be similar in terms of either connecting to an internal or external bluetooth receiver. There are however latency issues with some solutions depending on your tv/ audio receiver set up. The easiest and most ideal solution is for your tv to have bluetooth built in and then you just need to pair your brand new headphones through the tv audio menu settings. This headphone has bluetooth 5.2 which should not have any latency issues with the connection but if the source only supports an older bluetooth codec, you may have audio lagging. There are solutions to this too but it is something you might run into.",
+            "userNickname": null,
+            "badges": [],
+            "images": [],
+            "submitted_at": "2022-05-16T20:43:31Z",
+            "submitted_utc": 1652733811.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "a49f56a2-f853-3f1e-833d-44f763dc8c1f",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2025-04-27T09:15:45.000-05:00",
+            "text": "Will a Bluetooth  transmitter work with a Sony TV Model: KDL-40W4100 (not a smart TV) and Sony wireless headphones - Sony WH-1000XM5? If so, Which one shouldI Purchase?\nThank you -",
+            "userNickname": null,
+            "badges": [],
+            "images": [],
+            "submitted_at": "2025-04-27T14:15:45Z",
+            "submitted_utc": 1745763345.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "ec71b98a-2989-3623-9137-90ddca5b2e0f",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2022-11-26T22:17:43.000-06:00",
+            "text": "If your TV can support Bluetooth audio devices, these ought to work, though obviously I haven't tested them with your TV.\n\nIf you have a Sony Bravia TV with digital audio out via optical fiber, you can connect a WLA-NS7 Bluetooth transmitter to your TV and then pair this headphone with the WLA-NS7 for some really nice surround sound capabilities.  That may be more than you're looking for, but it's really nice.",
+            "userNickname": "netskip",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-11-27T04:17:43Z",
+            "submitted_utc": 1669522663.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-05-16T18:31:23Z",
+        "submitted_utc": 1652725883.0
+      },
+      {
+        "answerCount": 3,
+        "bazaarvoiceId": "9737798",
+        "id": "24c798f9-d749-3c09-866f-1176b06e126e",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-05-23T06:36:07.000-05:00",
+        "text": null,
+        "title": "I just received the headphones and I’m very happy with them. But why is the wind reduction mode gone? I used that all the time while walking or cycling in a windy environment…",
+        "userNickname": "Merrie",
+        "answers": [
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "18ac5d81-a39c-3c78-9b7a-e4778e5d9618",
+            "negativeFeedbackCount": 1,
+            "positiveFeedbackCount": 8,
+            "submissionTime": "2022-05-24T17:57:30.000-05:00",
+            "text": "Great question Merrie, the new WH1000XM5s have two processors and 8 microphones to help eliminate wind or any unwanted noise from your experience. So, we are always checking for and removing wind noise from your experience. No need for you to turn that feature on and off in new WH1000XM5s.\n\nWe hope you enjoy your new headphones. -Sam",
+            "userNickname": "SonyListens",
+            "badges": [
+              {
+                "code": "bestAnswer",
+                "description": "This answer has been voted the best by other users.",
+                "name": "Best Answer"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-05-24T22:57:30Z",
+            "submitted_utc": 1653433050.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "d659c639-55af-3b0c-8557-75d86b6ce07d",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 2,
+            "submissionTime": "2022-08-28T21:07:17.000-05:00",
+            "text": "Their isnt a specific option for it like the m4s but they have it built into the walking noice cancelation setting",
+            "userNickname": "vinphyn",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-08-29T02:07:17Z",
+            "submitted_utc": 1661738837.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "ccb65a6f-b1bb-30c7-a614-8ee600305d35",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 2,
+            "submissionTime": "2022-07-15T22:56:58.000-05:00",
+            "text": "Mine does well at blocking wind without this feature.",
+            "userNickname": "Surfacepro7",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-07-16T03:56:58Z",
+            "submitted_utc": 1657943818.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-05-23T11:36:07Z",
+        "submitted_utc": 1653305767.0
+      },
+      {
+        "answerCount": 5,
+        "bazaarvoiceId": "9812882",
+        "id": "fc417250-346f-3ed7-b00c-d3789b37d682",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-07-27T21:58:52.000-05:00",
+        "text": null,
+        "title": "Briefly had a pair of MX4. Loved the audio quality, but I returned them because they were unusable for phone calls. Found online that a lot of other people had the same issues. Has this been fixed with the MX5?",
+        "userNickname": "SamB",
+        "answers": [
+          {
+            "brandImageUrl": null,
+            "id": "bebe6c83-fb91-309c-83c5-16f4f6d538c0",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 6,
+            "submissionTime": "2022-07-30T08:04:43.000-05:00",
+            "text": "I use mine for calls and zoom calls all dAY long with no issues whatsoever",
+            "userNickname": "AlexF",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-07-30T13:04:43Z",
+            "submitted_utc": 1659186283.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "ff1c3b74-8124-38f8-b017-0176455d25dd",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2022-08-04T05:51:11.000-05:00",
+            "text": "Sort of but not really the added microphones help isolate your voice but I would recommend looking at a review on YouTube that displays the sound quality!",
+            "userNickname": "Uravgreview",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-08-04T10:51:11Z",
+            "submitted_utc": 1659610271.0
+          },
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "9582a224-b557-37de-9679-d2a18952c93a",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2022-07-28T11:27:01.000-05:00",
+            "text": "Hi SamB, we appreciate your interests in our WH1000XM5. We have increased the number of microphones from 2 to 4 that capture your voice. The WH1000XM5s are calibrated to only pick up your voice even in a noisy area. These changes result in crystal clear calls on the WH1000XM5. \n\nIn addition, these headphones have 2 processors that control 8 microphones for unprecedented noise cancellation and exceptional call quality. With a newly developed 30mm driver, DSEE – Extreme and Hi-Res audio support they provide awe-inspiring audio quality. Hope this helps. Regards, Erin",
+            "userNickname": "SonyListens",
+            "badges": [],
+            "images": [],
+            "submitted_at": "2022-07-28T16:27:01Z",
+            "submitted_utc": 1659025621.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "d27c1cbb-4f1b-314c-a8e9-c4efe3418394",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2023-06-08T00:07:27.000-05:00",
+            "text": "I just got the 5 and people cannot hear me speak on a phone call. Very disappointing.",
+            "userNickname": "StacyB",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2023-06-08T05:07:27Z",
+            "submitted_utc": 1686200847.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "28560501-a7f4-3e62-8bac-d33503bbbe56",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2022-09-02T16:44:49.000-05:00",
+            "text": "I would say the microphone is way better based on a couple experiences I had from using my friends MX4’s",
+            "userNickname": "Coldbrewed",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-09-02T21:44:49Z",
+            "submitted_utc": 1662155089.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-07-28T02:58:52Z",
+        "submitted_utc": 1658977132.0
+      },
+      {
+        "answerCount": 4,
+        "bazaarvoiceId": "9803540",
+        "id": "3c9d8615-f069-30fc-bd75-7216edab4a15",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-07-19T21:54:48.000-05:00",
+        "text": null,
+        "title": "I bought these they were good but should I be worried about the sweat from my ears .",
+        "userNickname": "Person",
+        "answers": [
+          {
+            "brandImageUrl": null,
+            "id": "8d6399c8-2bd2-3eba-ab2b-14c7c66e93f4",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 5,
+            "submissionTime": "2022-07-29T10:00:57.000-05:00",
+            "text": "Compared to the Xm4s these make me sweat so much. The vegan leather also feels sticky against your skin if your working out or doing heavy physical activities.",
+            "userNickname": "Kayleiane",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              },
+              {
+                "code": "bestAnswer",
+                "description": "This answer has been voted the best by other users.",
+                "name": "Best Answer"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-07-29T15:00:57Z",
+            "submitted_utc": 1659106857.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "966e0a97-f479-3cad-a887-552e026840de",
+            "negativeFeedbackCount": 1,
+            "positiveFeedbackCount": 3,
+            "submissionTime": "2022-09-16T20:32:24.000-05:00",
+            "text": "There’s a little note when you open the headphones that you SHOULDNT sweat but sometimes you can’t help it. I think they’re made more for everyday wear vs going to the gym.",
+            "userNickname": "Anker",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [
+              {
+                "id": "6c8adfa7-9cb1-38f3-9c08-7f53dd445d27",
+                "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/760a3b121eddfc84e6ba87aa00cc8805.jpg"
+              }
+            ],
+            "submitted_at": "2022-09-17T01:32:24Z",
+            "submitted_utc": 1663378344.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "6f11e746-ef07-3f4f-a3bb-4a8a52c12103",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2022-07-22T09:25:19.000-05:00",
+            "text": "I was using them when our A/C was having issues, you just wipe them down with an absorbent microfiber cloth, get it ever so damp if you need to.",
+            "userNickname": "BestTechBuy",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-07-22T14:25:19Z",
+            "submitted_utc": 1658499919.0
+          },
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "bceaad4f-83ad-3b9f-a45a-f877fcd569db",
+            "negativeFeedbackCount": 1,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2022-07-20T16:03:31.000-05:00",
+            "text": "Hi Person, thank you for your question. While the WH1000XM5 units don’t have an IPX rating, you can still enjoy a simple walk in the park or light workouts shouldn't be of concern. \n\nIf you're looking for headphones that can be used for more serious workouts, you may consider checking our WF-1000XM4. \n\nI hope this helps.\nErin",
+            "userNickname": "SonyListens",
+            "badges": [],
+            "images": [],
+            "submitted_at": "2022-07-20T21:03:31Z",
+            "submitted_utc": 1658351011.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-07-20T02:54:48Z",
+        "submitted_utc": 1658285688.0
+      },
+      {
+        "answerCount": 3,
+        "bazaarvoiceId": "9958249",
+        "id": "c4a0e403-9d24-3b43-9748-f3169821507c",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-11-25T11:08:24.000-06:00",
+        "text": null,
+        "title": "Does the WH-1000XM5 have a bigger head span. I have the WH-1000XM4's and my head is XL or XXL. I Love the WH-1000XM4's. Just wish they fit my size head so they didn't feel as tight at times. I would up grade for the better microphone / call features.",
+        "userNickname": "Carl",
+        "answers": [
+          {
+            "brandImageUrl": null,
+            "id": "72f115ee-1ef9-33ae-86b3-fc8697519233",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 5,
+            "submissionTime": "2022-12-23T16:50:11.000-06:00",
+            "text": "Yeah, they fit bigger heads better and are much more smoothly adjustable.",
+            "userNickname": "MarcusR",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-12-23T22:50:11Z",
+            "submitted_utc": 1671835811.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "87d5ac50-2ab5-3d73-b2e3-64679b29d50a",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 5,
+            "submissionTime": "2022-11-26T08:27:33.000-06:00",
+            "text": "I myself have a large head wear a size 8 plus hat. The headphones at max extension are quite comfortable for extended listening periods.",
+            "userNickname": "MJN87",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-11-26T14:27:33Z",
+            "submitted_utc": 1669472853.0
+          },
+          {
+            "brandImageUrl": "https://photos-us.bazaarvoice.com/photo/2/YnJhbmRhbnN3ZXJzOmJhZGdlb3ZlcnJpZGVpbWFnZQ/437f780c-4612-5f32-9afa-f0afeba6444b",
+            "id": "0e418ca2-44aa-32d1-9498-080bc32bcab2",
+            "negativeFeedbackCount": 3,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2022-11-26T09:17:30.000-06:00",
+            "text": "Hi Carl, thanks for your interest in the WH1000XM5. The headphones slider can be adjusted to best fit any head size. We have increased the number of microphones from 2 to 4 that capture your voice. The WH1000XM5s are calibrated to only pick up your voice even in a noisy area. With the Precise Voice Pickup Technology of these headphones, your calls should come in crystal clear.\n\nOur ultra-comfortable WH-1000XM5 headphones rewrite the rules for distraction-free listening and exceptional call clarity. Two processors control multiple microphones for unprecedented noise canceling while Auto NC Optimizer automatically optimizes noise canceling based on your wearing conditions and environment. The specially designed 30-mm driver unit delivers superior sound quality for all your entertainment.\n\nI hope this helps. \nErin",
+            "userNickname": "SonyListens",
+            "badges": [],
+            "images": [],
+            "submitted_at": "2022-11-26T15:17:30Z",
+            "submitted_utc": 1669475850.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-11-25T17:08:24Z",
+        "submitted_utc": 1669396104.0
+      },
+      {
+        "answerCount": 4,
+        "bazaarvoiceId": "9796874",
+        "id": "24e3f7b3-0fb8-3a75-9135-5cd78a795c6b",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-07-14T10:03:44.000-05:00",
+        "text": null,
+        "title": "I dropped my pair of xm5s from around 2 feet from the ground on the carpet. It fell very lightly. Should I be worried? What is the mechanical shock resistance on these headphones? Should I be concerned about internal damage?",
+        "userNickname": "Ambience",
+        "answers": [
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "03e2f461-8a45-3554-811f-7c8b8522f81e",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 2,
+            "submissionTime": "2022-07-20T16:20:01.000-05:00",
+            "text": "Thanks for reaching out to us, Ambience. If your headphones are working properly then you shouldn’t worry about the small drop. If you have an issue in the future, please reach out to us.\n\nHope this helps. \nErin",
+            "userNickname": "SonyListens",
+            "badges": [
+              {
+                "code": "bestAnswer",
+                "description": "This answer has been voted the best by other users.",
+                "name": "Best Answer"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-07-20T21:20:01Z",
+            "submitted_utc": 1658352001.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "9a42e599-c5dd-35d9-af52-5d2363ce7b92",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 2,
+            "submissionTime": "2022-07-19T05:44:33.000-05:00",
+            "text": "If they still play music, no",
+            "userNickname": "Chill",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-07-19T10:44:33Z",
+            "submitted_utc": 1658227473.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "e0685d64-0f5c-37e1-9336-a376b2f8ed5a",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2022-09-04T16:57:07.000-05:00",
+            "text": "I've dropped mine from higher up on harder surfaces, no issues for me so far.",
+            "userNickname": "BENNNNNNNN",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-09-04T21:57:07Z",
+            "submitted_utc": 1662328627.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "49cf2c87-ad3b-3980-846d-16510cf0fd62",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2022-07-15T16:27:15.000-05:00",
+            "text": "I don’t think so.",
+            "userNickname": "jmp53",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-07-15T21:27:15Z",
+            "submitted_utc": 1657920435.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-07-14T15:03:44Z",
+        "submitted_utc": 1657811024.0
+      },
+      {
+        "answerCount": 3,
+        "bazaarvoiceId": "10139486",
+        "id": "de6d9074-08cc-3d4c-82a3-18681b0ad4b5",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2023-05-09T14:20:51.000-05:00",
+        "text": null,
+        "title": "Can the new XM..5 headphones be used on a US airline traveling on a 11hr flt international.\r\nDo i need to have any type of cable to 'plug' in if required to use these headphones.",
+        "userNickname": "delaware462",
+        "answers": [
+          {
+            "brandImageUrl": null,
+            "id": "09f50e19-2b8f-3794-b700-97ec1d59aaa6",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 3,
+            "submissionTime": "2023-05-26T04:23:22.000-05:00",
+            "text": "11 hour flight no problem at all. The xm5 is rated for 30 hours on a full charge, more if you don't use all of the features. Real world heavy use I get at least 25 out of mine. \n\nRe: plug-in, if you  mean power, you need to have a USB type C cable to charge them, but again you should not need to for an 11 hour flight. If you mean audio, they can work wirelessly or can be  plugged into an audio device with the included 3.5mm audio cable. I use these as travel studio headphones, plugged in more than wireless generally. Both modes are good, the fact that these have both was a primary factor for me to buy them.",
+            "userNickname": "EventHorizon",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2023-05-26T09:23:22Z",
+            "submitted_utc": 1685093002.0
+          },
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "4fb3f6fd-a1c6-3647-b56f-2e55cba2aaaa",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2023-06-05T19:24:01.000-05:00",
+            "text": "Hi delaware462,\n\nThank you for the inquiry! If you use the headset at a place where it is restricted to use Bluetooth devices such as on an airplane, you can use the headset as noise canceling headphones while the headset is connected to a device via the supplied headphone cable and the headset is turned on. The headset supports High-Resolution Audio playback.\n\nNOTE: Make sure that you insert the cable until it clicks. If the plug is not connected correctly, you may not hear the sound properly.\n\nThe WH-1000XM5 headphones rewrite the rules for distraction-free listening. The WH1000XM5 has two processors that control 8 microphones for unprecedented noise cancellation and exceptional call quality. With a newly developed driver, DSEE – Extreme and Hires audio support the WH-1000XM5 headphones provide awe-inspiring audio quality.\n\nRegards,\nDavid",
+            "userNickname": "SonyListens",
+            "badges": [],
+            "images": [],
+            "submitted_at": "2023-06-06T00:24:01Z",
+            "submitted_utc": 1686011041.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "037d43b0-2cc7-3018-818f-330f4fb51eb0",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2023-05-23T21:05:28.000-05:00",
+            "text": "yes u need a regular stereo cable.",
+            "userNickname": "KellyL",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2023-05-24T02:05:28Z",
+            "submitted_utc": 1684893928.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2023-05-09T19:20:51Z",
+        "submitted_utc": 1683660051.0
+      },
+      {
+        "answerCount": 4,
+        "bazaarvoiceId": "9746034",
+        "id": "8ab3e4da-e64f-378f-b7a7-d4385786dada",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2022-05-29T22:06:06.000-05:00",
+        "text": null,
+        "title": "does it conne ct to multiple devices",
+        "userNickname": "kk",
+        "answers": [
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "a9949de8-4998-3690-9f49-ad4fb6b9a42f",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 3,
+            "submissionTime": "2022-05-30T13:10:00.000-05:00",
+            "text": "Hi Kk,\n\nThank you so much for your inquiry. For total convenience, these headphones support Multipoint feature which allows you to connect 2 Bluetooth devices (smartphone, tablet, laptop, etc.) to the headphones simultaneously. So when a call comes in, your headphones know which device is ringing and connects to the right one automatically. You’ll also be able to quickly switch your headphones to either of the two devices at the touch of a button.\n\nAdditional information:\n• When Bluetooth connections are established between 2 devices and the headset, another paired device can be connected via Bluetooth connection.\n• If you try to make a Bluetooth connection with the headset by operating the third device, the Bluetooth connection with the last device that played music will be maintained, and the Bluetooth connection with the other device will be disconnected. Then a Bluetooth connection between the third device and the headset is established.\n\nFor more on \"Connecting the headset to 2 devices simultaneously (multipoint connection)\", please check our help guide link here: https://helpguide.sony.net/mdr/wh1000xm5/v1/en/contents/TP1000541784.html\n\nRegards,\nJess",
+            "userNickname": "SonyListens",
+            "badges": [
+              {
+                "code": "bestAnswer",
+                "description": "This answer has been voted the best by other users.",
+                "name": "Best Answer"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-05-30T18:10:00Z",
+            "submitted_utc": 1653934200.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "cd3afb32-ffc8-377f-a52d-745eee5cffb2",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2022-06-06T07:56:34.000-05:00",
+            "text": "Yes",
+            "userNickname": "Hayder",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-06-06T12:56:34Z",
+            "submitted_utc": 1654520194.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "de6d38ba-3bc0-3eb6-ae2c-db2a3cf0e197",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2022-06-02T12:15:38.000-05:00",
+            "text": "Yes, these do feature multi-connect.",
+            "userNickname": "jfh007",
+            "badges": [
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-06-02T17:15:38Z",
+            "submitted_utc": 1654190138.0
+          },
+          {
+            "brandImageUrl": null,
+            "id": "ca89cc7f-a232-31c6-85de-5d3d66453fb0",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 0,
+            "submissionTime": "2022-05-30T17:03:35.000-05:00",
+            "text": "In the app it shows it can connect up to 2!",
+            "userNickname": "Gcsly",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2022-05-30T22:03:35Z",
+            "submitted_utc": 1653948215.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2022-05-30T03:06:06Z",
+        "submitted_utc": 1653879966.0
+      },
+      {
+        "answerCount": 2,
+        "bazaarvoiceId": "10168347",
+        "id": "31d770b8-477d-3001-96a6-85a458f8deef",
+        "isAiGenerated": false,
+        "negativeFeedbackCount": 0,
+        "positiveFeedbackCount": 0,
+        "submissionTime": "2023-06-10T20:55:31.000-05:00",
+        "text": null,
+        "title": "Is it made in Japan ?",
+        "userNickname": "Sonyfan",
+        "answers": [
+          {
+            "brandImageUrl": null,
+            "id": "feff030a-2a86-3ac9-9cf8-6fce4bfdfe1a",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2023-07-02T13:48:35.000-05:00",
+            "text": "They are typically made in Malaysia.",
+            "userNickname": "MichaelC",
+            "badges": [
+              {
+                "code": "VerifiedPurchaser",
+                "description": "We’ve verified that this content was written by people who purchased this item at Best Buy.",
+                "name": "Verified Purchaser"
+              },
+              {
+                "code": "rewardZoneNumberV3",
+                "description": "My Best Buy members receive promotional considerations or entries into drawings for writing reviews.",
+                "name": "My Best Buy\\u00ae Member"
+              },
+              {
+                "code": "bestAnswer",
+                "description": "This answer has been voted the best by other users.",
+                "name": "Best Answer"
+              }
+            ],
+            "images": [],
+            "submitted_at": "2023-07-02T18:48:35Z",
+            "submitted_utc": 1688323715.0
+          },
+          {
+            "brandImageUrl": "https://bestbuy.ugc.bazaarvoice.com/answers/3545w/6934/badge.jpg",
+            "id": "b34086bf-8435-3377-b12a-84cdec944579",
+            "negativeFeedbackCount": 0,
+            "positiveFeedbackCount": 1,
+            "submissionTime": "2023-06-12T13:23:01.000-05:00",
+            "text": "Hi Sonyfan, thanks for your question. Sony headphones are made in our factory in Malaysia.\n\nOur ultra comfortable WH-1000XM5 headphones rewrite the rules for distraction-free listening and exceptional call clarity. Two processors control multiple microphones for unprecedented noise cancelling while Auto NC Optimizer automatically optimizes noise cancelling based on your wearing conditions and environment. The specially designed 30 mm driver unit delivers superior sound quality for all your entertainment.\n\nRegards,\nErin",
+            "userNickname": "SonyListens",
+            "badges": [],
+            "images": [],
+            "submitted_at": "2023-06-12T18:23:01Z",
+            "submitted_utc": 1686594181.0
+          }
+        ],
+        "images": [],
+        "submitted_at": "2023-06-11T01:55:31Z",
+        "submitted_utc": 1686448531.0
+      }
+    ]
+  }
+}
