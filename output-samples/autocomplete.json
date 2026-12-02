@@ -5,7 +5,7 @@
     "originalQuery": "airpo"
   },
   "count": 10,
-  "queryResponseTime": 8,
+  "queryResponseTime": 9,
   "suggestions": [
     {
       "isLLMSourced": "false",
@@ -31,17 +31,17 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10190061"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "12309532"
+          "skuId": "12559140"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
           "skuId": "12309536"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "12309532"
         },
         {
           "source": "ORGANIC",
@@ -154,17 +154,17 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10190061"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "13253843"
+          "skuId": "12559140"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
           "skuId": "13254078"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "13253843"
         },
         {
           "source": "ORGANIC",
@@ -213,7 +213,7 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10190061"
+          "skuId": "12559140"
         },
         {
           "source": "ORGANIC",
@@ -233,66 +233,7 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "13320745"
-        }
-      ]
-    },
-    {
-      "isLLMSourced": "true",
-      "isLLMGenerated": "false",
-      "isAppended": "false",
-      "term": "airpods pro",
-      "category": [
-        {
-          "name": "Earbud & In-Ear Headphones",
-          "id": "pcmcat143000050007"
-        }
-      ],
-      "products": [
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "6376563"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "13253964"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "6376564"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "6376553"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "10190062"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "10190061"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "13253720"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "13275639"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "13253758"
+          "skuId": "13303150"
         }
       ]
     },
@@ -341,7 +282,66 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
+          "skuId": "13275639"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "13253872"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "13253758"
+        }
+      ]
+    },
+    {
+      "isLLMSourced": "true",
+      "isLLMGenerated": "false",
+      "isAppended": "false",
+      "term": "airpods pro",
+      "category": [
+        {
+          "name": "Earbud & In-Ear Headphones",
+          "id": "pcmcat143000050007"
+        }
+      ],
+      "products": [
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
           "skuId": "6376563"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "13253964"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "6376564"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "6376553"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "10190062"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "12559140"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "13253720"
         },
         {
           "source": "ORGANIC",
@@ -400,17 +400,17 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
+          "skuId": "11081243"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
           "skuId": "11375783"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
           "skuId": "13253720"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "10555088"
         }
       ]
     },
@@ -429,17 +429,17 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
+          "skuId": "6683915"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
           "skuId": "6683917"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
           "skuId": "6683912"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "6683915"
         },
         {
           "source": "ORGANIC",
@@ -464,12 +464,12 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10901840"
+          "skuId": "10901842"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10901847"
+          "skuId": "10901845"
         }
       ]
     },
@@ -540,23 +540,28 @@
       "isLLMSourced": "true",
       "isLLMGenerated": "false",
       "isAppended": "false",
-      "term": "airpods pro 2",
+      "term": "airpods max 2",
       "category": [
         {
-          "name": "Earbud & In-Ear Headphones",
-          "id": "pcmcat143000050007"
+          "name": "Over-Ear Headphones",
+          "id": "pcmcat331200050001"
         }
       ],
       "products": [
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "6376563"
+          "skuId": "13253796"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "13253720"
+          "skuId": "13253843"
+        },
+        {
+          "source": "ORGANIC",
+          "type": "searchSuggestion",
+          "skuId": "13254078"
         },
         {
           "source": "ORGANIC",
@@ -566,32 +571,27 @@
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "6376564"
+          "skuId": "12772908"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10845412"
+          "skuId": "6494846"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10190062"
+          "skuId": "13275639"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "10190061"
+          "skuId": "13253872"
         },
         {
           "source": "ORGANIC",
           "type": "searchSuggestion",
-          "skuId": "12141373"
-        },
-        {
-          "source": "ORGANIC",
-          "type": "searchSuggestion",
-          "skuId": "12204570"
+          "skuId": "13253758"
         }
       ]
     }

@@ -50,7 +50,13 @@
         "commentCount": 0,
         "writeCommentUrl": "/site/reviews/submission/6505727/review/452613346?campaignid=RR_&return=",
         "submissionTime": "2026-12-01T12:01:06.000-06:00",
-        "brandResponses": [],
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nHi Rishi, <br /><br />We could not be more pleased to hear that your WH-1000XM5 headphones have been working seamlessly without a single issue. Consistent, reliable performance and effortless everyday listening are exactly what we aim to deliver with every pair.<br /><br />Thank you for trusting Sony with your audio experience!<br /><br />Regards, <br />Dominick\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/sony-global.jpg\" alt=\"sony-global\" title=\"sony-global\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T23:15:32.000Z"
+          }
+        ],
         "badges": [
           {
             "badgeCode": "Incentivized",
@@ -144,7 +150,13 @@
         "commentCount": 0,
         "writeCommentUrl": "/site/reviews/submission/6538379/review/452580549?campaignid=RR_&return=",
         "submissionTime": "2026-12-01T09:17:56.000-06:00",
-        "brandResponses": [],
+        "brandResponses": [
+          {
+            "name": "SonyListens",
+            "responseHtml": "\nHi UrbanGuy, <br /><br />We are beyond pleased to hear that your first month with the WH-1000XM5 headphones has been smooth and trouble-free. With dual processors powering our industry-leading noise cancellation, they are built to help you tune out distractions and stay immersed wherever your day takes you.<br /><br />We really appreciate you being part of the Sony family!<br /><br />Regards, <br />Dominick\n    <img src=\"https://s3.amazonaws.com/stratos-logos/logos/sony-global.jpg\" alt=\"sony-global\" title=\"sony-global\" style=\"display:block !important; margin-top:2em !important; border:1px solid #ccc !important; padding:2px !important; background-color:white !important;\" />\n",
+            "submissionTime": "2026-12-01T22:45:31.000Z"
+          }
+        ],
         "badges": [
           {
             "badgeCode": "Incentivized",
@@ -774,27 +786,11 @@
           "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
         },
         {
-          "photoId": "480275e3-b0c2-346a-9df0-f4d2e6cfd3ba",
-          "caption": null,
-          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/70924236-60ee-5caf-88d6-f2a785e685cb",
-          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/fb5b586d659c527dffd1f0a9aaf81b45.jpg",
-          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/2b8031c3-e76a-5c4c-9cc2-c93ad0d68e14",
-          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
-        },
-        {
           "photoId": "10ca2c05-33c8-3449-b1c9-8461b56e2586",
           "caption": null,
           "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/19c0f270-9e55-56fb-b6ba-696962118ed5",
           "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/c0f03e665ff4f6c2d680624fe8f6a0f2.jpg",
           "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/8acb868a-c7de-5c48-8f56-cb08ff2b9d72",
-          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
-        },
-        {
-          "photoId": "813926cf-bdec-3868-ba7a-9f4580cb51d1",
-          "caption": null,
-          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/ef7db2e9-6e8b-5959-88b6-7a66faf9d4e6",
-          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/6285b5dde7ca2738c3d79405d3f4c8a7.jpg",
-          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/d1e4d582-5c15-5627-896b-eb001eab810a",
           "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
         },
         {
@@ -811,6 +807,22 @@
           "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/c2fcba04-e975-54ea-8163-b81d1d260b2c",
           "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/a5765dbec5c2494cc7a29ecbe3555ae2.jpg",
           "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/e26a9177-68c3-5030-8674-71c2147883c5",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        },
+        {
+          "photoId": "480275e3-b0c2-346a-9df0-f4d2e6cfd3ba",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/70924236-60ee-5caf-88d6-f2a785e685cb",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/fb5b586d659c527dffd1f0a9aaf81b45.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/2b8031c3-e76a-5c4c-9cc2-c93ad0d68e14",
+          "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+        },
+        {
+          "photoId": "813926cf-bdec-3868-ba7a-9f4580cb51d1",
+          "caption": null,
+          "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/ef7db2e9-6e8b-5959-88b6-7a66faf9d4e6",
+          "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/6285b5dde7ca2738c3d79405d3f4c8a7.jpg",
+          "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/d1e4d582-5c15-5627-896b-eb001eab810a",
           "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
         }
       ],
@@ -892,27 +904,11 @@
             "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
           },
           {
-            "photoId": "480275e3-b0c2-346a-9df0-f4d2e6cfd3ba",
-            "caption": null,
-            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/70924236-60ee-5caf-88d6-f2a785e685cb",
-            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/fb5b586d659c527dffd1f0a9aaf81b45.jpg",
-            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/2b8031c3-e76a-5c4c-9cc2-c93ad0d68e14",
-            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
-          },
-          {
             "photoId": "10ca2c05-33c8-3449-b1c9-8461b56e2586",
             "caption": null,
             "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/19c0f270-9e55-56fb-b6ba-696962118ed5",
             "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/c0f03e665ff4f6c2d680624fe8f6a0f2.jpg",
             "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/8acb868a-c7de-5c48-8f56-cb08ff2b9d72",
-            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
-          },
-          {
-            "photoId": "813926cf-bdec-3868-ba7a-9f4580cb51d1",
-            "caption": null,
-            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/ef7db2e9-6e8b-5959-88b6-7a66faf9d4e6",
-            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/6285b5dde7ca2738c3d79405d3f4c8a7.jpg",
-            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/d1e4d582-5c15-5627-896b-eb001eab810a",
             "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
           },
           {
@@ -929,6 +925,22 @@
             "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/c2fcba04-e975-54ea-8163-b81d1d260b2c",
             "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/a5765dbec5c2494cc7a29ecbe3555ae2.jpg",
             "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/e26a9177-68c3-5030-8674-71c2147883c5",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          },
+          {
+            "photoId": "480275e3-b0c2-346a-9df0-f4d2e6cfd3ba",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/70924236-60ee-5caf-88d6-f2a785e685cb",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/fb5b586d659c527dffd1f0a9aaf81b45.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/2b8031c3-e76a-5c4c-9cc2-c93ad0d68e14",
+            "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
+          },
+          {
+            "photoId": "813926cf-bdec-3868-ba7a-9f4580cb51d1",
+            "caption": null,
+            "normalUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/ef7db2e9-6e8b-5959-88b6-7a66faf9d4e6",
+            "piscesUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/ugc/photos/thumbnail/6285b5dde7ca2738c3d79405d3f4c8a7.jpg",
+            "thumbnailUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86YmVzdGJ1eQ/d1e4d582-5c15-5627-896b-eb001eab810a",
             "reviewId": "19aa2b3a-8b47-3029-b148-73c3eeea9804"
           }
         ],

@@ -163,7 +163,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (989 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (995 KB)
 
 ### Get product details
 
@@ -224,7 +224,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/reviews.mjs) · [cURL](examples/curl/reviews.sh) · [Output sample](output-samples/reviews.json) (59 KB)
+[Node.js](examples/nodejs/reviews.mjs) · [cURL](examples/curl/reviews.sh) · [Output sample](output-samples/reviews.json) (61 KB)
 
 ### Get product questions
 
@@ -322,7 +322,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (1062 KB)
+[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (1104 KB)
 
 ### Get laptop and computer deals
 
@@ -441,7 +441,7 @@ A real response from `GET /v1/bestbuy/search`, trimmed to the first items of eac
 ```json
 {
   "query": "noise cancelling headphones",
-  "total_results": 433,
+  "total_results": 434,
   "products": [
     {
       "sku": "6554460",
